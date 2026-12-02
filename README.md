@@ -3,7 +3,7 @@
 [![Last release date](https://img.shields.io/github/release-date/andystewart999/qBittorrent_MkII)](https://github.com/andystewart999/qBittorrent_MkII/releases)
 [![Contributors](https://img.shields.io/github/contributors/andystewart999/qBittorrent_MkII)](https://github.com/andystewart999/qBittorrent_MkII/graphs/contributors)
 [![Project license](https://img.shields.io/github/license/andystewart999/qBittorrent_MkII)](https://github.com/andystewart999/qBittorrent_MkII/blob/master/LICENSE)
-![hacs](https://img.shields.io/badge/hacs-standard_installation-darkorange.svg)
+![home assistant marketplace](https://img.shields.io/badge/default-8A2BE2)
 ![type](https://img.shields.io/badge/type-custom_component-forestgreen.svg)
 
 Enhanced version of Home Assistant's built-in qBittorrent integration
